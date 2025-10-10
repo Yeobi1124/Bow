@@ -31,6 +31,9 @@ void ABowPlayerController::BeginPlay()
 		}
 
 	}
+	
+	// Test Code
+	UE_LOG(LogTemp, Warning, TEXT("Bow Player Controller is spawned!"));
 }
 
 void ABowPlayerController::SetupInputComponent()
